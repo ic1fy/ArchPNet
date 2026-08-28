@@ -1,0 +1,47 @@
+data:
+  path: dataset/REFIT/House_5.csv
+  dataset: REFIT
+  time_column: Time
+  aggregate_column: Aggregate
+  appliance: Washer
+state:
+  on_threshold_watts: 50
+  off_threshold_watts: 20
+  min_on_samples: 5
+  max_inactive_samples: 80
+  min_event_samples: 20
+  short_event_peak_watts: 200
+runtime:
+  seed: 2026
+  deterministic: true
+  num_workers: 0
+network:
+  embedding_dim: 256
+  patch_size: 4
+  bilstm_layers: 3
+  dropout: 0.1
+  local_routing_filter_kernel: 5
+  local_routing_filter_channels: 8
+  initial_root_count: 3
+  children_per_split: 2
+  max_tree_depth: 3
+  prototype_temperature: 0.20
+  off_key_count: 10
+  state_initial_bias: -4.5
+  state_entmax_alpha: 1.5
+  active_entmax_alpha: 1.5
+  entmax_temperature: 1.0
+tree_growth:
+  split_fraction: 0.5
+  max_splits_per_round: 3
+  growth_learning_rate: 0.0002
+  child_value_split_scale: 0.2
+  child_key_query_scale: 0.0
+  split_patience: 10
+  split_min_epochs: 20
+  initial_split_min_epochs: 100
+  max_split_rounds: 5
+  min_epochs_after_last_split: 30
+  min_samples_per_child: 16
+  min_child_cluster_fraction: 0.05
+  min_split_reconstruction_gain: 0.0
