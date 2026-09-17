@@ -1,4 +1,4 @@
-# ArchPNet: Adaptive Routing with Compositional Hierarchical Prototypes for Interpretable Non-Intrusive Load Monitoring
+# State-Conditioned Prototype Matching with Adaptive Hierarchical Refinement for Interpretable Non-Intrusive Load Monitoring
 
 <p align="center">
   <img src="assets/pipeline.png" width="95%">
